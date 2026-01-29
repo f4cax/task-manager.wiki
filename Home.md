@@ -1,5 +1,3 @@
-```markdown
-# Task Manager
 
 Task Manager is a simple command-line application for managing daily tasks.
 
